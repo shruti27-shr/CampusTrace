@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: #f6f8fb;
+  color: #1f2a37;
+}
+
+.brand-mark {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 60%, #084298 100%);
+  color: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.card-item-img {
+  height: 190px;
+  object-fit: cover;
+  background: #eef2f7;
+}
+
+.photo-preview {
+  max-width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+}
+
+.badge-lost {
+  background-color: #dc3545;
+}
+.badge-found {
+  background-color: #198754;
+}
+
+.empty-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #6c757d;
+}
+
+.page-header {
+  margin-bottom: 1.25rem;
+}
+
+.match-card {
+  border-left: 4px solid #0d6efd;
+}
+
+.small-muted {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
