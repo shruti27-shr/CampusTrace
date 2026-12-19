@@ -75,3 +75,10 @@ VITE_API_URL=http://localhost:8080/api
 ## Notes
 - Uploaded photos are stored in `backend/uploads/` and served from `/api/files/{filename}`.
 - For production, use a strong `app.jwt.secret`, restrict CORS, and configure durable file storage.
+
+## Screenshots
+<img width="1900" height="902" alt="Screenshot 2026-12-20 012352" src="https://github.com/user-attachments/assets/d131edd7-82aa-4163-98e0-2029eeaa2a21" />
+<img width="1877" height="906" alt="Screenshot 2026-12-20 012728" src="https://github.com/user-attachments/assets/5110b06c-d77b-4cf9-896d-8eb2c3998657" />
+<img width="1901" height="712" alt="Screenshot 2026-12-20 013510" src="https://github.com/user-attachments/assets/e65384fe-8900-4010-b972-f786b60931d4" />
+<img width="1898" height="902" alt="Screenshot 2026-12-20 013737" src="https://github.com/user-attachments/assets/6facb754-b0b1-402a-9859-dcc0826573f0" />
+
